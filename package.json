@@ -1,0 +1,29 @@
+{
+  "name": "dsh-plugin-security-audit",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: run a live security health check on the deployment (credential file permissions, process-env secrets, permission/approval mode, telemetry, anonymous id, LAN exposure, sandbox backend) and get an actionable report mapping each finding to upstream discussions.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/truelove-dreamer/dsh-plugin-security-audit.git"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "security",
+    "audit",
+    "healthcheck"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
